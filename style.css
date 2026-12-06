@@ -1,0 +1,209 @@
+body {
+    background-color: wheat;
+    font-family: Georgia, serif;
+    margin: 0;
+    color: #682222;
+}
+
+header {
+    width: 92%;
+    margin: 25px auto;
+}
+
+.logo {
+    text-align: center;
+    color: #405b50;
+    padding: 15px;
+}
+
+.logo h1 {
+    display: inline-block;
+    letter-spacing: 8px;
+    font-size: 32px;
+    margin-left: 15px;
+}
+
+.lemon {
+    display: inline-block;
+    font-size: 65px;
+    vertical-align: middle;
+}
+
+nav {
+    background-color: #333;
+    border-radius: 18px;
+    padding: 18px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 5px;
+}
+
+nav a:hover {
+    color: #f4c879;
+}
+
+.banner {
+    width: 86%;
+    margin: 30px auto 20px;
+    padding: 35px 25px;
+    border-radius: 20px;
+    color: white;
+    background-image: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)), url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400");
+    background-size: cover;
+    background-position: center;
+}
+
+.banner h2 {
+    font-size: 36px;
+}
+
+.banner p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.home-cards {
+    width: 92%;
+    margin: 20px auto;
+    display: flex;
+    gap: 20px;
+}
+
+.home-card {
+    background-color: #f8e7d1;
+    padding: 20px;
+    border-radius: 20px;
+    width: 33.33%;
+}
+
+.home-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    margin: 10px 0;
+}
+
+.home-card h2 {
+    font-size: 25px;
+}
+
+.home-card p {
+    line-height: 1.5;
+}
+
+.home-card a {
+    color: #244f42;
+    font-weight: bold;
+}
+
+.hours {
+    text-align: center;
+}
+
+.page {
+    width: 90%;
+    margin: 35px auto;
+    min-height: 450px;
+}
+
+.page h2 {
+    text-align: center;
+    color: #405b50;
+    font-size: 32px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.food-grid, .team-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.food, .person {
+    background-color: #f8e7d1;
+    width: 22%;
+    min-width: 210px;
+    padding: 12px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.food img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.person img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.food h3, .person h3 {
+    color: #405b50;
+}
+
+.contact-box {
+    background-color: #f8e7d1;
+    width: 65%;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 15px;
+    line-height: 2;
+}
+
+footer {
+    background-color: #405b50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+@media screen and (max-width: 700px) {
+    .logo h1 {
+        font-size: 22px;
+        letter-spacing: 3px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+    .home-cards {
+        display: block;
+    }
+
+    .home-card {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .food, .person {
+        width: 90%;
+    }
+
+    .contact-box {
+        width: 90%;
+    }
+}
